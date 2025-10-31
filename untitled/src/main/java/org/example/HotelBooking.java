@@ -158,10 +158,10 @@ public class HotelBooking {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Masukkan Nama Tamu: ");
+        System.out.print("Masukkan Nama Anda: ");
         String name = input.nextLine();
 
-        System.out.print("Masukkan Jenis Kamar (Standard/Deluxe/Suite): ");
+        System.out.print("Masukkan Jenis Kamar : ");
         String room = input.nextLine();
 
         System.out.print("Masukkan Lama Menginap (malam): ");
